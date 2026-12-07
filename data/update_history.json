@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "generated_at_local": "2026-12-07T07:56:50.329219+00:00",
+      "generated_at_utc": "2026-12-07T07:56:50.329219+00:00",
+      "beaches_count": 45,
+      "weather_items": 45,
+      "forecast_items": 45,
+      "sea_points": 12,
+      "source": "github-actions"
+    },
+    {
       "generated_at_local": "2026-12-06T22:45:28.264222+00:00",
       "generated_at_utc": "2026-12-06T22:45:28.264222+00:00",
       "beaches_count": 45,
@@ -165,15 +174,6 @@
     {
       "generated_at_local": "2026-11-27T13:50:12.727111+00:00",
       "generated_at_utc": "2026-11-27T13:50:12.727111+00:00",
-      "beaches_count": 45,
-      "weather_items": 45,
-      "forecast_items": 45,
-      "sea_points": 12,
-      "source": "github-actions"
-    },
-    {
-      "generated_at_local": "2026-11-27T00:33:39.140896+00:00",
-      "generated_at_utc": "2026-11-27T00:33:39.140896+00:00",
       "beaches_count": 45,
       "weather_items": 45,
       "forecast_items": 45,
