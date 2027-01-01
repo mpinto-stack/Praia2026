@@ -1,29 +1,29 @@
 {
-  "generated_at_local": "2027-01-01T01:21:54.148249+00:00",
-  "generated_at_utc": "2027-01-01T01:21:54.148249+00:00",
+  "generated_at_local": "2027-01-01T12:42:34.111001+00:00",
+  "generated_at_utc": "2027-01-01T12:42:34.111001+00:00",
   "items": [
     {
       "name": "Praia da Amoreira",
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.1,
-          "temp_min": 8.9,
-          "wind_speed_10m_max": 15.9,
+          "temp_max": 14.8,
+          "temp_min": 8.8,
+          "wind_speed_10m_max": 14.3,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.7,
-          "temp_min": 14.5,
-          "wind_speed_10m_max": 24.3,
+          "temp_max": 16.3,
+          "temp_min": 14.1,
+          "wind_speed_10m_max": 20.8,
           "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.0,
-          "temp_min": 16.0,
-          "wind_speed_10m_max": 24.1,
+          "temp_max": 16.8,
+          "temp_min": 15.6,
+          "wind_speed_10m_max": 23.6,
           "weather_code": 80
         }
       ]
@@ -33,23 +33,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.1,
-          "temp_min": 8.8,
-          "wind_speed_10m_max": 15.9,
+          "temp_max": 14.8,
+          "temp_min": 8.7,
+          "wind_speed_10m_max": 14.3,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.7,
-          "temp_min": 14.5,
-          "wind_speed_10m_max": 24.3,
+          "temp_max": 16.3,
+          "temp_min": 14.1,
+          "wind_speed_10m_max": 20.8,
           "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.0,
-          "temp_min": 15.9,
-          "wind_speed_10m_max": 24.1,
+          "temp_max": 16.7,
+          "temp_min": 15.6,
+          "wind_speed_10m_max": 23.6,
           "weather_code": 80
         }
       ]
@@ -59,23 +59,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.2,
-          "temp_min": 10.1,
-          "wind_speed_10m_max": 14.6,
+          "temp_max": 14.9,
+          "temp_min": 9.7,
+          "wind_speed_10m_max": 14.3,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.9,
-          "temp_min": 14.6,
-          "wind_speed_10m_max": 22.4,
-          "weather_code": 61
+          "temp_max": 16.5,
+          "temp_min": 14.3,
+          "wind_speed_10m_max": 21.1,
+          "weather_code": 80
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 16.0,
-          "wind_speed_10m_max": 24.8,
+          "temp_max": 16.9,
+          "temp_min": 15.7,
+          "wind_speed_10m_max": 24.9,
           "weather_code": 80
         }
       ]
@@ -85,23 +85,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 8.8,
-          "wind_speed_10m_max": 15.9,
+          "temp_max": 14.7,
+          "temp_min": 8.7,
+          "wind_speed_10m_max": 14.3,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.6,
-          "temp_min": 14.4,
-          "wind_speed_10m_max": 24.3,
+          "temp_max": 16.2,
+          "temp_min": 14.0,
+          "wind_speed_10m_max": 20.8,
           "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 16.9,
-          "temp_min": 15.9,
-          "wind_speed_10m_max": 24.1,
+          "temp_max": 16.7,
+          "temp_min": 15.5,
+          "wind_speed_10m_max": 23.6,
           "weather_code": 80
         }
       ]
@@ -111,23 +111,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 14.9,
-          "temp_min": 8.6,
-          "wind_speed_10m_max": 15.9,
+          "temp_max": 14.6,
+          "temp_min": 8.5,
+          "wind_speed_10m_max": 14.3,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.5,
-          "temp_min": 14.2,
-          "wind_speed_10m_max": 24.3,
+          "temp_max": 16.1,
+          "temp_min": 13.9,
+          "wind_speed_10m_max": 20.8,
           "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 16.8,
-          "temp_min": 15.7,
-          "wind_speed_10m_max": 24.1,
+          "temp_max": 16.5,
+          "temp_min": 15.4,
+          "wind_speed_10m_max": 23.6,
           "weather_code": 80
         }
       ]
@@ -137,23 +137,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 8.8,
-          "wind_speed_10m_max": 15.9,
+          "temp_max": 14.7,
+          "temp_min": 8.6,
+          "wind_speed_10m_max": 14.3,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.6,
-          "temp_min": 14.4,
-          "wind_speed_10m_max": 24.3,
+          "temp_max": 16.2,
+          "temp_min": 14.0,
+          "wind_speed_10m_max": 20.8,
           "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 16.9,
-          "temp_min": 15.9,
-          "wind_speed_10m_max": 24.1,
+          "temp_max": 16.7,
+          "temp_min": 15.5,
+          "wind_speed_10m_max": 23.6,
           "weather_code": 80
         }
       ]
@@ -163,23 +163,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.1,
-          "temp_min": 8.9,
-          "wind_speed_10m_max": 15.9,
+          "temp_max": 14.8,
+          "temp_min": 8.8,
+          "wind_speed_10m_max": 14.3,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.7,
-          "temp_min": 14.5,
-          "wind_speed_10m_max": 24.3,
+          "temp_max": 16.3,
+          "temp_min": 14.1,
+          "wind_speed_10m_max": 20.8,
           "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.0,
-          "temp_min": 16.0,
-          "wind_speed_10m_max": 24.1,
+          "temp_max": 16.8,
+          "temp_min": 15.6,
+          "wind_speed_10m_max": 23.6,
           "weather_code": 80
         }
       ]
@@ -189,23 +189,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.2,
-          "temp_min": 10.0,
-          "wind_speed_10m_max": 14.6,
+          "temp_max": 14.8,
+          "temp_min": 9.7,
+          "wind_speed_10m_max": 14.3,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.8,
-          "temp_min": 14.6,
-          "wind_speed_10m_max": 22.4,
-          "weather_code": 61
+          "temp_max": 16.5,
+          "temp_min": 14.2,
+          "wind_speed_10m_max": 21.1,
+          "weather_code": 80
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.0,
-          "temp_min": 16.0,
-          "wind_speed_10m_max": 24.8,
+          "temp_max": 16.9,
+          "temp_min": 15.7,
+          "wind_speed_10m_max": 24.9,
           "weather_code": 80
         }
       ]
@@ -215,23 +215,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.2,
-          "temp_min": 10.1,
-          "wind_speed_10m_max": 14.6,
+          "temp_max": 14.9,
+          "temp_min": 9.7,
+          "wind_speed_10m_max": 14.3,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.9,
-          "temp_min": 14.6,
-          "wind_speed_10m_max": 22.4,
-          "weather_code": 61
+          "temp_max": 16.5,
+          "temp_min": 14.3,
+          "wind_speed_10m_max": 21.1,
+          "weather_code": 80
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 16.0,
-          "wind_speed_10m_max": 24.8,
+          "temp_max": 16.9,
+          "temp_min": 15.7,
+          "wind_speed_10m_max": 24.9,
           "weather_code": 80
         }
       ]
@@ -241,23 +241,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.1,
-          "temp_min": 8.0,
-          "wind_speed_10m_max": 14.3,
+          "temp_max": 14.7,
+          "temp_min": 7.6,
+          "wind_speed_10m_max": 13.7,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.5,
-          "temp_min": 14.3,
-          "wind_speed_10m_max": 23.4,
+          "temp_max": 16.3,
+          "temp_min": 13.8,
+          "wind_speed_10m_max": 21.4,
           "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 15.8,
-          "wind_speed_10m_max": 24.4,
+          "temp_max": 16.8,
+          "temp_min": 15.5,
+          "wind_speed_10m_max": 23.8,
           "weather_code": 80
         }
       ]
@@ -267,23 +267,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.1,
-          "temp_min": 8.0,
-          "wind_speed_10m_max": 14.3,
+          "temp_max": 14.7,
+          "temp_min": 7.6,
+          "wind_speed_10m_max": 13.7,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.5,
-          "temp_min": 14.3,
-          "wind_speed_10m_max": 23.4,
+          "temp_max": 16.3,
+          "temp_min": 13.8,
+          "wind_speed_10m_max": 21.4,
           "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 15.8,
-          "wind_speed_10m_max": 24.4,
+          "temp_max": 16.8,
+          "temp_min": 15.5,
+          "wind_speed_10m_max": 23.8,
           "weather_code": 80
         }
       ]
@@ -293,23 +293,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.3,
-          "temp_min": 11.1,
-          "wind_speed_10m_max": 14.7,
+          "temp_max": 14.8,
+          "temp_min": 10.6,
+          "wind_speed_10m_max": 14.2,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.1,
-          "temp_min": 14.8,
-          "wind_speed_10m_max": 22.8,
-          "weather_code": 80
+          "temp_max": 16.9,
+          "temp_min": 14.6,
+          "wind_speed_10m_max": 22.9,
+          "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 16.2,
-          "wind_speed_10m_max": 26.0,
+          "temp_max": 16.9,
+          "temp_min": 15.8,
+          "wind_speed_10m_max": 24.6,
           "weather_code": 80
         }
       ]
@@ -319,23 +319,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.3,
-          "temp_min": 11.1,
-          "wind_speed_10m_max": 14.7,
+          "temp_max": 14.8,
+          "temp_min": 10.6,
+          "wind_speed_10m_max": 14.2,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.1,
-          "temp_min": 14.8,
-          "wind_speed_10m_max": 22.8,
-          "weather_code": 80
+          "temp_max": 16.9,
+          "temp_min": 14.6,
+          "wind_speed_10m_max": 22.9,
+          "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 16.2,
-          "wind_speed_10m_max": 26.0,
+          "temp_max": 16.9,
+          "temp_min": 15.8,
+          "wind_speed_10m_max": 24.6,
           "weather_code": 80
         }
       ]
@@ -346,29 +346,51 @@
         {
           "date": "2027-01-01",
           "temp_max": 15.2,
-          "temp_min": 8.8,
-          "wind_speed_10m_max": 14.2,
+          "temp_min": 8.3,
+          "wind_speed_10m_max": 13.8,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.2,
-          "temp_min": 13.7,
-          "wind_speed_10m_max": 23.0,
-          "weather_code": 61
+          "temp_max": 17.1,
+          "temp_min": 13.3,
+          "wind_speed_10m_max": 23.3,
+          "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.6,
-          "temp_min": 15.9,
-          "wind_speed_10m_max": 27.4,
-          "weather_code": 61
+          "temp_max": 17.5,
+          "temp_min": 15.4,
+          "wind_speed_10m_max": 28.9,
+          "weather_code": 3
         }
       ]
     },
     {
       "name": "Praia da Salema",
-      "days": []
+      "days": [
+        {
+          "date": "2027-01-01",
+          "temp_max": 15.2,
+          "temp_min": 8.3,
+          "wind_speed_10m_max": 13.8,
+          "weather_code": 3
+        },
+        {
+          "date": "2027-01-02",
+          "temp_max": 17.1,
+          "temp_min": 13.3,
+          "wind_speed_10m_max": 23.3,
+          "weather_code": 3
+        },
+        {
+          "date": "2027-01-03",
+          "temp_max": 17.5,
+          "temp_min": 15.5,
+          "wind_speed_10m_max": 28.9,
+          "weather_code": 3
+        }
+      ]
     },
     {
       "name": "Praia do Burgau",
@@ -376,23 +398,23 @@
         {
           "date": "2027-01-01",
           "temp_max": 15.9,
-          "temp_min": 8.9,
-          "wind_speed_10m_max": 14.5,
+          "temp_min": 7.9,
+          "wind_speed_10m_max": 14.6,
           "weather_code": 2
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.5,
+          "temp_max": 17.4,
           "temp_min": 13.4,
-          "wind_speed_10m_max": 23.6,
+          "wind_speed_10m_max": 24.7,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.8,
-          "temp_min": 15.7,
-          "wind_speed_10m_max": 24.6,
-          "weather_code": 61
+          "temp_max": 17.9,
+          "temp_min": 15.5,
+          "wind_speed_10m_max": 31.7,
+          "weather_code": 3
         }
       ]
     },
@@ -401,24 +423,24 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 8.0,
-          "wind_speed_10m_max": 15.2,
+          "temp_max": 14.7,
+          "temp_min": 7.0,
+          "wind_speed_10m_max": 14.5,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.4,
-          "temp_min": 14.5,
-          "wind_speed_10m_max": 23.4,
-          "weather_code": 80
+          "temp_max": 16.2,
+          "temp_min": 14.3,
+          "wind_speed_10m_max": 23.0,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 15.9,
-          "wind_speed_10m_max": 24.8,
-          "weather_code": 80
+          "temp_max": 16.6,
+          "temp_min": 15.6,
+          "wind_speed_10m_max": 24.2,
+          "weather_code": 61
         }
       ]
     },
@@ -427,24 +449,24 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 8.0,
-          "wind_speed_10m_max": 15.2,
+          "temp_max": 14.7,
+          "temp_min": 7.0,
+          "wind_speed_10m_max": 14.5,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.4,
-          "temp_min": 14.5,
-          "wind_speed_10m_max": 23.4,
-          "weather_code": 80
+          "temp_max": 16.2,
+          "temp_min": 14.3,
+          "wind_speed_10m_max": 23.0,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 15.9,
-          "wind_speed_10m_max": 24.8,
-          "weather_code": 80
+          "temp_max": 16.6,
+          "temp_min": 15.6,
+          "wind_speed_10m_max": 24.2,
+          "weather_code": 61
         }
       ]
     },
@@ -453,23 +475,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 11.5,
-          "wind_speed_10m_max": 15.8,
+          "temp_max": 14.8,
+          "temp_min": 11.0,
+          "wind_speed_10m_max": 15.9,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.9,
-          "temp_min": 14.9,
-          "wind_speed_10m_max": 23.6,
-          "weather_code": 61
+          "temp_max": 16.7,
+          "temp_min": 14.5,
+          "wind_speed_10m_max": 23.3,
+          "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 16.2,
-          "wind_speed_10m_max": 28.2,
+          "temp_max": 16.9,
+          "temp_min": 15.8,
+          "wind_speed_10m_max": 26.1,
           "weather_code": 61
         }
       ]
@@ -479,23 +501,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 11.5,
-          "wind_speed_10m_max": 15.8,
+          "temp_max": 14.8,
+          "temp_min": 11.0,
+          "wind_speed_10m_max": 15.9,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.9,
-          "temp_min": 14.9,
-          "wind_speed_10m_max": 23.6,
-          "weather_code": 61
+          "temp_max": 16.7,
+          "temp_min": 14.5,
+          "wind_speed_10m_max": 23.3,
+          "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 16.2,
-          "wind_speed_10m_max": 28.2,
+          "temp_max": 16.9,
+          "temp_min": 15.8,
+          "wind_speed_10m_max": 26.1,
           "weather_code": 61
         }
       ]
@@ -505,23 +527,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 11.4,
-          "wind_speed_10m_max": 15.8,
+          "temp_max": 14.8,
+          "temp_min": 10.9,
+          "wind_speed_10m_max": 15.9,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.8,
-          "temp_min": 14.8,
-          "wind_speed_10m_max": 23.6,
-          "weather_code": 61
+          "temp_max": 16.7,
+          "temp_min": 14.5,
+          "wind_speed_10m_max": 23.3,
+          "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 16.2,
-          "wind_speed_10m_max": 28.2,
+          "temp_max": 16.8,
+          "temp_min": 15.8,
+          "wind_speed_10m_max": 26.1,
           "weather_code": 61
         }
       ]
@@ -531,23 +553,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 11.4,
-          "wind_speed_10m_max": 15.8,
+          "temp_max": 14.8,
+          "temp_min": 10.9,
+          "wind_speed_10m_max": 15.9,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.8,
-          "temp_min": 14.8,
-          "wind_speed_10m_max": 23.6,
-          "weather_code": 61
+          "temp_max": 16.7,
+          "temp_min": 14.5,
+          "wind_speed_10m_max": 23.3,
+          "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 16.2,
-          "wind_speed_10m_max": 28.2,
+          "temp_max": 16.8,
+          "temp_min": 15.8,
+          "wind_speed_10m_max": 26.1,
           "weather_code": 61
         }
       ]
@@ -557,23 +579,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 14.9,
-          "temp_min": 11.4,
-          "wind_speed_10m_max": 15.8,
+          "temp_max": 14.7,
+          "temp_min": 10.9,
+          "wind_speed_10m_max": 15.9,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.8,
-          "temp_min": 14.7,
-          "wind_speed_10m_max": 23.6,
-          "weather_code": 61
+          "temp_max": 16.6,
+          "temp_min": 14.4,
+          "wind_speed_10m_max": 23.3,
+          "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.0,
-          "temp_min": 16.1,
-          "wind_speed_10m_max": 28.2,
+          "temp_max": 16.8,
+          "temp_min": 15.7,
+          "wind_speed_10m_max": 26.1,
           "weather_code": 61
         }
       ]
@@ -584,23 +606,23 @@
         {
           "date": "2027-01-01",
           "temp_max": 15.0,
-          "temp_min": 8.6,
-          "wind_speed_10m_max": 14.2,
+          "temp_min": 8.1,
+          "wind_speed_10m_max": 13.8,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.0,
-          "temp_min": 13.5,
-          "wind_speed_10m_max": 23.0,
-          "weather_code": 61
+          "temp_max": 16.9,
+          "temp_min": 13.1,
+          "wind_speed_10m_max": 23.3,
+          "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.4,
-          "temp_min": 15.7,
-          "wind_speed_10m_max": 27.4,
-          "weather_code": 61
+          "temp_max": 17.3,
+          "temp_min": 15.3,
+          "wind_speed_10m_max": 28.9,
+          "weather_code": 3
         }
       ]
     },
@@ -610,23 +632,23 @@
         {
           "date": "2027-01-01",
           "temp_max": 15.8,
-          "temp_min": 8.8,
-          "wind_speed_10m_max": 14.5,
+          "temp_min": 7.8,
+          "wind_speed_10m_max": 14.6,
           "weather_code": 2
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.4,
+          "temp_max": 17.3,
           "temp_min": 13.2,
-          "wind_speed_10m_max": 23.6,
+          "wind_speed_10m_max": 24.7,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.7,
-          "temp_min": 15.6,
-          "wind_speed_10m_max": 24.6,
-          "weather_code": 61
+          "temp_max": 17.8,
+          "temp_min": 15.4,
+          "wind_speed_10m_max": 31.7,
+          "weather_code": 3
         }
       ]
     },
@@ -636,23 +658,23 @@
         {
           "date": "2027-01-01",
           "temp_max": 15.6,
-          "temp_min": 7.7,
-          "wind_speed_10m_max": 15.0,
+          "temp_min": 6.1,
+          "wind_speed_10m_max": 14.7,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.3,
-          "temp_min": 11.5,
-          "wind_speed_10m_max": 22.2,
+          "temp_max": 17.2,
+          "temp_min": 12.5,
+          "wind_speed_10m_max": 23.9,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.6,
-          "temp_min": 15.3,
-          "wind_speed_10m_max": 23.8,
-          "weather_code": 61
+          "temp_max": 17.8,
+          "temp_min": 15.2,
+          "wind_speed_10m_max": 29.8,
+          "weather_code": 3
         }
       ]
     },
@@ -661,23 +683,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 16.1,
-          "temp_min": 8.4,
-          "wind_speed_10m_max": 13.7,
+          "temp_max": 16.0,
+          "temp_min": 7.6,
+          "wind_speed_10m_max": 14.4,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.4,
-          "temp_min": 12.7,
-          "wind_speed_10m_max": 21.4,
+          "temp_max": 17.6,
+          "temp_min": 13.0,
+          "wind_speed_10m_max": 21.6,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 18.1,
-          "temp_min": 15.7,
-          "wind_speed_10m_max": 22.7,
+          "temp_max": 17.9,
+          "temp_min": 15.5,
+          "wind_speed_10m_max": 26.4,
           "weather_code": 3
         }
       ]
@@ -688,22 +710,22 @@
         {
           "date": "2027-01-01",
           "temp_max": 16.1,
-          "temp_min": 8.4,
-          "wind_speed_10m_max": 13.7,
+          "temp_min": 7.7,
+          "wind_speed_10m_max": 14.4,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.5,
-          "temp_min": 12.8,
-          "wind_speed_10m_max": 21.4,
+          "temp_max": 17.6,
+          "temp_min": 13.0,
+          "wind_speed_10m_max": 21.6,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 18.2,
-          "temp_min": 15.8,
-          "wind_speed_10m_max": 22.7,
+          "temp_max": 18.0,
+          "temp_min": 15.6,
+          "wind_speed_10m_max": 26.4,
           "weather_code": 3
         }
       ]
@@ -714,23 +736,23 @@
         {
           "date": "2027-01-01",
           "temp_max": 15.7,
-          "temp_min": 7.7,
-          "wind_speed_10m_max": 15.0,
+          "temp_min": 6.1,
+          "wind_speed_10m_max": 14.7,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.3,
-          "temp_min": 11.5,
-          "wind_speed_10m_max": 22.2,
+          "temp_max": 17.2,
+          "temp_min": 12.5,
+          "wind_speed_10m_max": 23.9,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.6,
-          "temp_min": 15.3,
-          "wind_speed_10m_max": 23.8,
-          "weather_code": 61
+          "temp_max": 17.8,
+          "temp_min": 15.2,
+          "wind_speed_10m_max": 29.8,
+          "weather_code": 3
         }
       ]
     },
@@ -739,23 +761,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 16.1,
-          "temp_min": 6.4,
-          "wind_speed_10m_max": 12.3,
+          "temp_max": 16.5,
+          "temp_min": 4.9,
+          "wind_speed_10m_max": 13.6,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.6,
-          "temp_min": 11.9,
-          "wind_speed_10m_max": 19.5,
+          "temp_max": 17.7,
+          "temp_min": 12.3,
+          "wind_speed_10m_max": 19.6,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 18.9,
-          "temp_min": 15.3,
-          "wind_speed_10m_max": 21.3,
+          "temp_max": 18.5,
+          "temp_min": 15.2,
+          "wind_speed_10m_max": 21.4,
           "weather_code": 3
         }
       ]
@@ -765,23 +787,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 16.1,
-          "temp_min": 8.4,
-          "wind_speed_10m_max": 13.7,
+          "temp_max": 16.0,
+          "temp_min": 7.6,
+          "wind_speed_10m_max": 14.4,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.4,
-          "temp_min": 12.7,
-          "wind_speed_10m_max": 21.4,
+          "temp_max": 17.5,
+          "temp_min": 12.9,
+          "wind_speed_10m_max": 21.6,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 18.1,
-          "temp_min": 15.7,
-          "wind_speed_10m_max": 22.7,
+          "temp_max": 17.9,
+          "temp_min": 15.5,
+          "wind_speed_10m_max": 26.4,
           "weather_code": 3
         }
       ]
@@ -791,23 +813,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 16.2,
-          "temp_min": 6.5,
-          "wind_speed_10m_max": 12.3,
+          "temp_max": 16.5,
+          "temp_min": 5.0,
+          "wind_speed_10m_max": 13.6,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 17.7,
-          "temp_min": 12.0,
-          "wind_speed_10m_max": 19.5,
+          "temp_max": 17.8,
+          "temp_min": 12.4,
+          "wind_speed_10m_max": 19.6,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 19.0,
-          "temp_min": 15.4,
-          "wind_speed_10m_max": 21.3,
+          "temp_max": 18.6,
+          "temp_min": 15.3,
+          "wind_speed_10m_max": 21.4,
           "weather_code": 3
         }
       ]
@@ -818,74 +840,52 @@
         {
           "date": "2027-01-01",
           "temp_max": 16.2,
-          "temp_min": 8.1,
-          "wind_speed_10m_max": 12.4,
+          "temp_min": 7.1,
+          "wind_speed_10m_max": 12.8,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
           "temp_max": 17.7,
-          "temp_min": 9.9,
-          "wind_speed_10m_max": 21.2,
+          "temp_min": 10.9,
+          "wind_speed_10m_max": 20.4,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 19.3,
-          "temp_min": 14.4,
-          "wind_speed_10m_max": 19.5,
+          "temp_max": 19.1,
+          "temp_min": 13.7,
+          "wind_speed_10m_max": 22.8,
           "weather_code": 3
         }
       ]
     },
     {
       "name": "Praia dos Salgados",
-      "days": [
-        {
-          "date": "2027-01-01",
-          "temp_max": 16.2,
-          "temp_min": 8.1,
-          "wind_speed_10m_max": 12.4,
-          "weather_code": 3
-        },
-        {
-          "date": "2027-01-02",
-          "temp_max": 17.7,
-          "temp_min": 9.9,
-          "wind_speed_10m_max": 21.2,
-          "weather_code": 3
-        },
-        {
-          "date": "2027-01-03",
-          "temp_max": 19.3,
-          "temp_min": 14.4,
-          "wind_speed_10m_max": 19.5,
-          "weather_code": 3
-        }
-      ]
+      "days": []
     },
     {
       "name": "Praia de São Rafael",
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 16.0,
-          "temp_min": 7.9,
-          "wind_speed_10m_max": 12.4,
+          "temp_max": 16.1,
+          "temp_min": 6.9,
+          "wind_speed_10m_max": 12.8,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
           "temp_max": 17.5,
-          "temp_min": 9.7,
-          "wind_speed_10m_max": 21.2,
+          "temp_min": 10.8,
+          "wind_speed_10m_max": 20.4,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "temp_max": 19.1,
-          "temp_min": 14.2,
-          "wind_speed_10m_max": 19.5,
+          "temp_max": 18.9,
+          "temp_min": 13.5,
+          "wind_speed_10m_max": 22.8,
           "weather_code": 3
         }
       ]
@@ -895,24 +895,24 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 8.0,
-          "wind_speed_10m_max": 20.1,
+          "temp_max": 14.6,
+          "temp_min": 6.8,
+          "wind_speed_10m_max": 16.5,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.5,
-          "temp_min": 14.8,
-          "wind_speed_10m_max": 27.9,
-          "weather_code": 3
+          "temp_max": 15.8,
+          "temp_min": 14.6,
+          "wind_speed_10m_max": 23.4,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 16.7,
-          "temp_min": 15.7,
-          "wind_speed_10m_max": 26.0,
-          "weather_code": 80
+          "temp_max": 16.4,
+          "temp_min": 15.5,
+          "wind_speed_10m_max": 26.4,
+          "weather_code": 61
         }
       ]
     },
@@ -921,24 +921,24 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.1,
-          "temp_min": 8.2,
-          "wind_speed_10m_max": 20.1,
+          "temp_max": 14.8,
+          "temp_min": 7.0,
+          "wind_speed_10m_max": 16.5,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.6,
-          "temp_min": 14.9,
-          "wind_speed_10m_max": 27.9,
-          "weather_code": 3
+          "temp_max": 16.0,
+          "temp_min": 14.7,
+          "wind_speed_10m_max": 23.4,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 16.9,
-          "temp_min": 15.9,
-          "wind_speed_10m_max": 26.0,
-          "weather_code": 80
+          "temp_max": 16.6,
+          "temp_min": 15.6,
+          "wind_speed_10m_max": 26.4,
+          "weather_code": 61
         }
       ]
     },
@@ -947,24 +947,24 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 14.9,
-          "temp_min": 7.2,
-          "wind_speed_10m_max": 17.0,
+          "temp_max": 14.6,
+          "temp_min": 5.9,
+          "wind_speed_10m_max": 14.4,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.4,
-          "temp_min": 14.0,
-          "wind_speed_10m_max": 23.8,
-          "weather_code": 80
+          "temp_max": 15.7,
+          "temp_min": 13.6,
+          "wind_speed_10m_max": 21.3,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 16.6,
-          "temp_min": 15.3,
-          "wind_speed_10m_max": 23.4,
-          "weather_code": 80
+          "temp_max": 16.2,
+          "temp_min": 15.1,
+          "wind_speed_10m_max": 25.3,
+          "weather_code": 61
         }
       ]
     },
@@ -973,24 +973,24 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.1,
-          "temp_min": 6.3,
-          "wind_speed_10m_max": 14.4,
-          "weather_code": 3
+          "temp_max": 14.8,
+          "temp_min": 4.7,
+          "wind_speed_10m_max": 14.8,
+          "weather_code": 45
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.8,
-          "temp_min": 14.0,
-          "wind_speed_10m_max": 25.1,
-          "weather_code": 3
+          "temp_max": 16.3,
+          "temp_min": 13.8,
+          "wind_speed_10m_max": 22.0,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 16.8,
-          "temp_min": 15.6,
-          "wind_speed_10m_max": 24.8,
-          "weather_code": 80
+          "temp_max": 16.5,
+          "temp_min": 15.2,
+          "wind_speed_10m_max": 28.2,
+          "weather_code": 61
         }
       ]
     },
@@ -999,24 +999,24 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 6.2,
-          "wind_speed_10m_max": 14.4,
-          "weather_code": 3
+          "temp_max": 14.7,
+          "temp_min": 4.6,
+          "wind_speed_10m_max": 14.8,
+          "weather_code": 45
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.7,
-          "temp_min": 13.9,
-          "wind_speed_10m_max": 25.1,
-          "weather_code": 3
+          "temp_max": 16.2,
+          "temp_min": 13.7,
+          "wind_speed_10m_max": 22.0,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 16.7,
-          "temp_min": 15.5,
-          "wind_speed_10m_max": 24.8,
-          "weather_code": 80
+          "temp_max": 16.4,
+          "temp_min": 15.1,
+          "wind_speed_10m_max": 28.2,
+          "weather_code": 61
         }
       ]
     },
@@ -1025,24 +1025,24 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 8.0,
-          "wind_speed_10m_max": 15.2,
+          "temp_max": 14.7,
+          "temp_min": 7.0,
+          "wind_speed_10m_max": 14.5,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.4,
-          "temp_min": 14.5,
-          "wind_speed_10m_max": 23.4,
-          "weather_code": 80
+          "temp_max": 16.2,
+          "temp_min": 14.3,
+          "wind_speed_10m_max": 23.0,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.1,
-          "temp_min": 15.9,
-          "wind_speed_10m_max": 24.8,
-          "weather_code": 80
+          "temp_max": 16.6,
+          "temp_min": 15.6,
+          "wind_speed_10m_max": 24.2,
+          "weather_code": 61
         }
       ]
     },
@@ -1051,24 +1051,24 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.2,
-          "temp_min": 7.5,
-          "wind_speed_10m_max": 17.0,
+          "temp_max": 14.8,
+          "temp_min": 6.2,
+          "wind_speed_10m_max": 14.4,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.6,
-          "temp_min": 14.2,
-          "wind_speed_10m_max": 23.8,
-          "weather_code": 80
+          "temp_max": 15.9,
+          "temp_min": 13.8,
+          "wind_speed_10m_max": 21.3,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 16.9,
-          "temp_min": 15.6,
-          "wind_speed_10m_max": 23.4,
-          "weather_code": 80
+          "temp_max": 16.5,
+          "temp_min": 15.4,
+          "wind_speed_10m_max": 25.3,
+          "weather_code": 61
         }
       ]
     },
@@ -1077,23 +1077,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 8.5,
-          "wind_speed_10m_max": 16.5,
+          "temp_max": 14.8,
+          "temp_min": 7.9,
+          "wind_speed_10m_max": 15.8,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.5,
-          "temp_min": 14.4,
-          "wind_speed_10m_max": 21.6,
-          "weather_code": 80
+          "temp_max": 15.9,
+          "temp_min": 14.1,
+          "wind_speed_10m_max": 23.5,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.0,
-          "temp_min": 15.4,
-          "wind_speed_10m_max": 23.2,
+          "temp_max": 16.4,
+          "temp_min": 15.3,
+          "wind_speed_10m_max": 25.7,
           "weather_code": 80
         }
       ]
@@ -1103,23 +1103,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 14.8,
-          "temp_min": 8.3,
-          "wind_speed_10m_max": 16.5,
+          "temp_max": 14.6,
+          "temp_min": 7.7,
+          "wind_speed_10m_max": 15.8,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.3,
-          "temp_min": 14.2,
-          "wind_speed_10m_max": 21.6,
-          "weather_code": 80
+          "temp_max": 15.7,
+          "temp_min": 13.9,
+          "wind_speed_10m_max": 23.5,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 16.8,
-          "temp_min": 15.2,
-          "wind_speed_10m_max": 23.2,
+          "temp_max": 16.2,
+          "temp_min": 15.1,
+          "wind_speed_10m_max": 25.7,
           "weather_code": 80
         }
       ]
@@ -1129,23 +1129,23 @@
       "days": [
         {
           "date": "2027-01-01",
-          "temp_max": 15.0,
-          "temp_min": 8.5,
-          "wind_speed_10m_max": 16.5,
+          "temp_max": 14.8,
+          "temp_min": 7.9,
+          "wind_speed_10m_max": 15.8,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "temp_max": 16.5,
-          "temp_min": 14.4,
-          "wind_speed_10m_max": 21.6,
-          "weather_code": 80
+          "temp_max": 15.9,
+          "temp_min": 14.1,
+          "wind_speed_10m_max": 23.5,
+          "weather_code": 61
         },
         {
           "date": "2027-01-03",
-          "temp_max": 17.0,
-          "temp_min": 15.4,
-          "wind_speed_10m_max": 23.2,
+          "temp_max": 16.4,
+          "temp_min": 15.3,
+          "wind_speed_10m_max": 25.7,
           "weather_code": 80
         }
       ]
